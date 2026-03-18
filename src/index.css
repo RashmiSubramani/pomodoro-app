@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  font-family: "Cookie", cursive;
+  color: beige;
+  background-color: black;
+  min-height: 100vh;
+  display: flex;
+  place-items: center;
+}
